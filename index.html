@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Carrinho de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>Loja Virtual Tec</h1>
+
+
+    </nav>
+
+    <main>
+        <section class="produtos">
+            <h2>Produtos disponíveis</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="./imagens/Notebook.webp" alt="Notebook">
+                    <h3>Notebook</h3>
+                    <p>R$ 2500,00</p>
+                    <button onclick="adicionarProduto('Notebook', 2500, './imagens/Notebook.webp')">
+                        Adicionar
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="./imagens/mouse.webp" alt="Mouse">
+                    <h3>Mouse</h3>
+                    <p>R$ 80,00</p>
+                    <button onclick="adicionarProduto('Mouse', 80, './imagens/mouse.webp')">
+                        Adicionar
+                    </button>
+                </div>
+
+                <div class="card">
+                    <img src="./imagens/teclado.jpg" alt="Teclado">
+                    <h3>Teclado</h3>
+                    <p>R$ 150,00</p>
+                    <button onclick="adicionarProduto('Teclado', 150, './imagens/teclado.jpg')">
+                        Adicionar
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="carrinho">
+            <h2>Carrinho de Compras</h2>
+
+            <div id="listaCarrinho"></div>
+
+            <h3>Total: R$ <span id="total">0,00</span></h3>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
